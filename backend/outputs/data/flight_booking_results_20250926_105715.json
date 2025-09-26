@@ -1,0 +1,128 @@
+{
+  "id": "run_20250926_105700",
+  "timestamp": "2025-09-26T10:57:00.221208",
+  "website": "goibibo",
+  "inputs": {
+    "passenger_name": "Kavya Reddy",
+    "email": "test.user@email.com",
+    "phone": "+91-9876543210",
+    "travel_date": "2025-10-06",
+    "travel_reason": "Business travel",
+    "passengers": 1,
+    "class_preference": "Business",
+    "meal_preference": "Veg",
+    "generated_at": "2025-09-26T10:57:10.102156",
+    "generation_method": "ai"
+  },
+  "flight": {
+    "airline": "Air India",
+    "flightNo": "AI101",
+    "departure_time": "09:30",
+    "arrival_time": "11:45",
+    "duration": "2h 15m",
+    "price": "₹5,500",
+    "departure": "Delhi (DEL)",
+    "arrival": "Mumbai (BOM)"
+  },
+  "booking": {
+    "pnr": "AI202509261057",
+    "booking_reference": "BK20250926105715",
+    "total_amount": "₹5,500",
+    "booking_status": "Pending Payment",
+    "passenger_count": 1,
+    "booking_date": "2025-09-26T10:57:15.098974",
+    "travel_date": "2025-09-26"
+  },
+  "screenshot_path": "outputs\\screenshots\\booking_run_20250926_105700.png",
+  "run_metadata": {
+    "duration": "0:00:14.916529",
+    "browser": "Fallback simulation",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "criteria": "shortest_duration",
+    "mode": "ai_generated"
+  },
+  "raw_data": {
+    "search_results": [
+      {
+        "airline": "SpiceJet",
+        "flight_no": "SP509",
+        "departure_time": "20:45",
+        "arrival_time": "22:46",
+        "duration": "2h 1m",
+        "price": "₹7,478",
+        "departure": "Delhi (DEL)",
+        "arrival": "Mumbai (BOM)",
+        "stops": "Non-stop",
+        "price_numeric": 7478,
+        "duration_minutes": 121
+      },
+      {
+        "airline": "SpiceJet",
+        "flight_no": "SP709",
+        "departure_time": "22:00",
+        "arrival_time": "00:12",
+        "duration": "2h 12m",
+        "price": "₹4,300",
+        "departure": "Delhi (DEL)",
+        "arrival": "Mumbai (BOM)",
+        "stops": "Non-stop",
+        "price_numeric": 4300,
+        "duration_minutes": 132
+      },
+      {
+        "airline": "IndiGo",
+        "flight_no": "IN462",
+        "departure_time": "21:15",
+        "arrival_time": "23:56",
+        "duration": "2h 41m",
+        "price": "₹7,793",
+        "departure": "Delhi (DEL)",
+        "arrival": "Mumbai (BOM)",
+        "stops": "Non-stop",
+        "price_numeric": 7793,
+        "duration_minutes": 161
+      },
+      {
+        "airline": "Air India",
+        "flight_no": "AI446",
+        "departure_time": "07:15",
+        "arrival_time": "09:46",
+        "duration": "2h 31m",
+        "price": "₹4,737",
+        "departure": "Delhi (DEL)",
+        "arrival": "Mumbai (BOM)",
+        "stops": "Non-stop",
+        "price_numeric": 4737,
+        "duration_minutes": 151
+      },
+      {
+        "airline": "IndiGo",
+        "flight_no": "IN132",
+        "departure_time": "20:30",
+        "arrival_time": "22:23",
+        "duration": "2h 53m",
+        "price": "₹6,270",
+        "departure": "Delhi (DEL)",
+        "arrival": "Mumbai (BOM)",
+        "stops": "Non-stop",
+        "price_numeric": 6270,
+        "duration_minutes": 173
+      }
+    ],
+    "selected_flight": {
+      "airline": "SpiceJet",
+      "flight_no": "SP509",
+      "departure_time": "20:45",
+      "arrival_time": "22:46",
+      "duration": "2h 1m",
+      "price": "₹7,478",
+      "departure": "Delhi (DEL)",
+      "arrival": "Mumbai (BOM)",
+      "stops": "Non-stop",
+      "price_numeric": 7478.0,
+      "duration_minutes": 121,
+      "departure_minutes": 1245,
+      "quality_score": 55.0
+    }
+  }
+}

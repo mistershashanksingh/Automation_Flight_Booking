@@ -1,0 +1,57 @@
+# Core FastAPI and server dependencies
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+python-dotenv
+
+# AI and ML dependencies 
+transformers
+torch
+datasets
+
+# Browser automation 
+browser-use
+scrapybara
+
+# Hugging Face integration 
+huggingface-hub
+
+# Additional utilities
+requests
+jinja2
+aiofiles
+asyncio
+
+# Optional cloud browser services
+browserbase
+
+# Development and testing
+pytest
+pytest-asyncio
+
+
+# Browser automation - Assignment Required
+browser-use
+playwright
+selenium
+
+# Cloud browser services - Assignment Required
+# Note: These may need to be installed separately based on availability
+# scrapybara
+# browserbase
+
+# HTTP requests and utilities
+requests
+aiohttp
+
+# Template and reporting
+
+beautifulsoup4
+
+# Development and testing
+pytest
+pytest-asyncio
+
+# Logging and utilities
+colorlog
